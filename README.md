@@ -1,1 +1,2 @@
 # Cobertura-de-los-gastos-financieros
+Analizadas las principales o más comunes características del ratio de estructura, queda entonces por comentar la otra parte integrante del índice que revela el apalancamiento financiero, teniendo como finalidad individualizar dentro del ratio de rentabilidad, el deterioro que sobre las utilidades producen los costos de dicha naturaleza. Visto desde otro ángulo, la instrumentación de este ratio intenta establecer cuál es la capacidad de la empresa para cubrir con sus utilidades, los costos provenientes de las fuentes de financiamiento.
